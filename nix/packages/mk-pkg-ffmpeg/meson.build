@@ -272,6 +272,9 @@ audio_full_options = [
     '--enable-filter=overlay',
     '--enable-filter=equalizer',
 
+    # muxers
+    '--enable-muxer=mp4',
+
     # TODO: `media_kit` checks the presence of the h264 decoder to determine if
     # `ffmpeg` is an audio or video variant, so we disable it for the audio
     # variant.
